@@ -4,6 +4,10 @@ How do three search algorithms place queens on a chessboard? This interactive Py
 
 The goal is to place one queen in every column so that no two share a row or diagonal. Each black circle represents a queen. The **attacks** counter counts conflicting pairs, so a solution needs both a full board and zero attacks.
 
+<p align="center">
+  <img src="n-queens.png" width="480" alt="The CSP solver has placed eight queens on an eight by eight board with zero attacking pairs.">
+</p>
+
 ## Run the visualizer
 
 Open a terminal in the project folder and run these commands. The quotes around the filename keep the parentheses intact.
